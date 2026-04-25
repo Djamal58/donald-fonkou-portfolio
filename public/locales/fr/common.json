@@ -1,0 +1,39 @@
+{
+  "title": "Artisanat Numérique Immersif",
+  "subtitle": "Basé à Abu Dhabi, Émirats Arabes Unis",
+  "scrollToExpand": "Déroulez pour explorer le Vibe",
+  "nav": {
+    "about": "À propos",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "sections": {
+    "uiux": {
+      "title": "UI/UX & Identité de Marque",
+      "description": "Créer l'excellence visuelle avec Figma, Adobe Creative Suite, et des résultats avérés. Augmentation de l'engagement sur les réseaux sociaux de 32% grâce à l'innovation design."
+    },
+    "aiVibe": {
+      "title": "IA & Vibe Coding",
+      "description": "Développement web rapide alimenté par Midjourney, Firefly et les plateformes sans-code. Créer des expériences numériques à la vitesse de la pensée."
+    },
+    "automation": {
+      "title": "Automatisation & IA Vocale",
+      "description": "Intégration intelligente des workflows avec n8n, Vapi et ElevenLabs. Simplifier la complexité par l'automatisation."
+    },
+    "web3": {
+      "title": "Web3 & Blockchain",
+      "description": "Expertise UI premium pour les écosystèmes crypto. Construire le langage visuel des futurs décentralisés."
+    }
+  },
+  "cta": {
+    "button": "Créons quelque chose d'extraordinaire",
+    "subtitle": "Transformez votre vision en réalité numérique immersive"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "ru": "Русский",
+    "ar": "العربية"
+  }
+}
